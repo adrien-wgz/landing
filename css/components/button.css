@@ -1,0 +1,36 @@
+.btn-primary {
+    color: white;
+    background-color: #734B5E;
+    padding: 14px 28px;
+    border-radius: 30px;           
+    display: inline-block;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #F5D3C8;
+    color: #734B5E;
+    transform: scale(1.2);
+}
+
+a{
+	text-decoration: none;
+}
+/* lien MV Agusta */
+.btn-blue {
+	background-color: #734B5E;
+	color : white;
+	padding :10px 15px;
+	border-radius: 4px;
+	display: inline-block; /* important pour transform */
+	transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.btn-blue:hover{
+	background-color:#F5D3C8;
+	transform: scale(1.2); /* agrandit sans bouger la page */
+	color:white;
+}

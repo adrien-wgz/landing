@@ -1,0 +1,64 @@
+
+@import url("components/container.css");
+@import url("components/container1.css");
+@import url("components/banner.css");
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/card.css");
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&family=Lora:wght@400..700&display=swap');
+
+
+body{
+	font-family:"Lora", serif;
+	font-size:18px;
+}
+
+
+a {
+	text-decoration: none;
+}
+
+.principal {
+	background-color: white;
+	flex-basis: 250px;
+	flex-grow: 0; 
+	max-width: 900px;
+	margin: 0px auto;
+}
+
+.roboto-slab-<uniquifier> {
+  font-family: "Roboto Slab", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+body{
+	background-color:#B1B7D1;
+	background-image: url();
+	font-family: Roboto Slab;
+	letter-spacing: 0px;
+	text-align: justify;
+}
+
+h1{
+	color:#7A6174;
+	font-size: 70px;
+	text-justify: center;
+	letter-spacing: 0px;
+	font-weight: 600;
+	
+}
+
+h1, h2, h3{
+	color:#8C7284;
+	font-family: Gravitas One;
+	
+}
+h2{
+	font-weight: lighter;
+}
+p{
+	font-size: 15px;
+}

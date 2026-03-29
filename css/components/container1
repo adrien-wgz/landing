@@ -1,0 +1,156 @@
+div {
+	background: white;                         
+	background 
+	padding: 20px;                             /* Internal space */
+	border-radius: 4px;                        /* Small radius */
+	box-shadow: 0 10px 30px rgba(0,0,0,0.1);  
+    margin :50px;
+    text-align: center;
+}
+body{
+	background-color:#B1B7D1;
+	background-image: url();
+	font-family: Big caslon;
+	letter-spacing: 0px;
+	text-align: justify;
+}
+
+h1{
+	color:#7A6174;
+	font-size: 70px;
+	text-justify: center;
+	letter-spacing: 0px;
+	font-weight: 600;
+	font-family: Times;
+}
+
+h2, h3{
+	color:#8C7284;
+	font-family: Chalkduster;
+	
+}
+h2{
+	font-weight: lighter;
+}
+p{
+	font-size: 15px;
+}
+
+/* image profil */
+#profil{
+	width:236px;
+	height:314,4px;
+	border-radius: 3%;
+}
+/* premier cadre */
+#first {
+	background-color: rgba(0, 0, 0, 0.08);
+	
+}
+
+#first p{
+	padding: 20px;
+}
+
+/* les div */
+.container{
+	width:700px;
+	margin:40px auto;
+}
+
+.card-white {
+	text-align: center;
+	padding:40px;
+}
+
+/*taille de la page*/
+}
+@media (max-width: 950px){
+	.container{
+		width:600px;
+	}
+}
+
+@media (max-width: 750px){
+	.container{
+		width:500px;
+	}
+}
+
+
+@media (max-width: 550px){
+	.container{
+		width:400px;
+	}
+}
+
+/* logo street */
+
+.img-circle {
+	border-radius:500px;
+}
+
+.shadowed {
+	box-shadow:5px 5px 3px rgba(0,0,0,0.1);
+}
+.title-with-logo {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 15px;
+}
+.logo-inline {
+	width: 40px;
+	height: 40px;
+	transition: transform 0.3s ease;
+}
+
+.logo-inline:hover {
+	transform: scale(1.5);
+}
+
+
+/* détail de la liste */
+}
+.list-inline{
+	padding-left: 0;
+	margin: 0;
+	list-style: none;
+}
+.list-inline li{
+	display: inline-block;
+	padding: 10px;
+}
+
+.list-inline i{
+	font-size: 40px;
+	color:#734B5E;
+	display: inline-block; /* important pour transform */
+	transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.list-inline i:hover{
+	transform: scale(1.5); /* agrandit sans bouger la page */
+	color:#F5D3C8;
+}
+
+
+/* lien MV Agusta */
+a{
+	text-decoration: none;
+}
+
+.btn-blue {
+	background-color: #734B5E;
+	color : white;
+	padding :10px 15px;
+	border-radius: 4px;
+	display: inline-block; /* important pour transform */
+	transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.btn-blue:hover{
+	background-color:#F5D3C8;
+	transform: scale(1.3); /* agrandit sans bouger la page */
+	color:white;
+}

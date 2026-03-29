@@ -1,0 +1,120 @@
+.all {
+	padding: 20px;                             /* Internal space */
+	border-radius: 10px;                        /* Small radius */
+	box-shadow: 0px 10px 30px rgba(0,0,0,0.1);  
+    margin :50px;
+    text-align: center;
+}
+
+
+.card-white {
+	background: white;
+	padding: 40px 0px;
+	border-radius: 4px;
+	box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+	margin: 50px 80px;
+	text-align: center;
+}
+
+
+
+/* image profil */
+#profil {
+    width: 236px;
+    height: 314.4px;
+    border-radius: 10px;
+    object-fit: cover;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+    margin: 20px auto;
+    display: block;           
+}
+
+/* premier cadre */
+#first {
+	background-color: rgba(0, 0, 0, 0.08);
+	
+}
+
+#first p{
+	padding: 20px;
+}
+
+
+
+
+
+/*taille de la page*/
+@media (max-width: 950px){
+	.container{
+		width:600px;
+	}
+}
+
+@media (max-width: 750px){
+	.container{
+		width:500px;
+	}
+}
+
+
+@media (max-width: 550px){
+	.container{
+		width:400px;
+	}
+}
+
+/* logo street */
+
+.img-circle {
+	border-radius:500px;
+}
+
+.shadowed {
+	box-shadow:5px 5px 3px rgba(0,0,0,0.1);
+}
+.title-with-logo {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 15px;
+}
+.logo-inline {
+	width: 40px;
+	height: 40px;
+	transition: transform 0.3s ease;
+}
+
+.logo-inline:hover {
+	transform: scale(1.5);
+}
+
+
+/* détail de la liste */
+
+.list-inline{
+	padding-left: 0;
+	margin: 0;
+	list-style: none;
+}
+.list-inline li{
+	display: inline-block;
+	padding: 10px;
+}
+
+.list-inline i{
+	font-size: 40px;
+	color:#734B5E;
+	display: inline-block; /* important pour transform */
+	transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.list-inline i:hover{
+	transform: scale(1.5); /* agrandit sans bouger la page */
+	color:#F5D3C8;
+}
+
+
+
+
+
+
